@@ -1,4 +1,4 @@
-# Transaction Sheild
+# LedgerLock
 
 In-memory MVCC transaction engine that prevents write-skew anomalies, with a visual demo and stress test.
 Pure HTML, CSS and JavaScript. No build step, no dependencies.
