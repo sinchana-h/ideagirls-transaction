@@ -1,4 +1,4 @@
-/* LedgerLock: a tiny in-memory MVCC transaction engine.
+/* TransactioSheild: a tiny in-memory MVCC transaction engine.
    Isolation modes:
    RC  - Read Committed: every read sees the latest committed value, no commit checks.
    SI  - Snapshot Isolation: reads come from the start snapshot, first-committer-wins on write-write conflicts.
@@ -129,5 +129,5 @@
     return s;
   }
 
-  g.LedgerLock = { Engine, makeJob, advance, stress };
+  g.TransactionSheild = { Engine, makeJob, advance, stress };
 })(window);
